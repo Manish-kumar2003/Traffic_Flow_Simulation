@@ -23,6 +23,21 @@ By parallelizing the computation, the simulation runs much faster on multicore C
 
 -----------
 
+# How to Clone
+To get started, clone this repository and move into the project folder:
+
+# Clone the repository
+git clone https://github.com/Manish-kumar2003/Traffic_Flow_Simulation.git
+# Navigate into the directory
+cd Traffic_Flow_Simulation
+
+If you downloaded the source code as a ZIP file instead:
+
+    Extract it to a preferred location.
+    Open a terminal in that directory to continue with the compilation steps below.
+
+-----------
+
 ## How to Compile and Run
 
 ### General Command
